@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Tests](https://img.shields.io/badge/tests-23%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-27%20passing-brightgreen)
 ![Offline](https://img.shields.io/badge/offline-no%20API%20keys-orange)
 
 ![SignBridge hero](assets/hero.png)
@@ -88,7 +88,7 @@ A production path would need: real hand datasets, skin/segmentation or MediaPipe
 
 - **Python 3** only (stdlib + `numpy`, `opencv-python-headless`, `matplotlib`)
 - **SQLite** for progress tracking (`~/.signbridge/progress.db`)
-- **pytest** — 21 real tests: dataset integrity (exactly 26 letters), quiz scoring math, feature extraction (11-D vector, blank-image edge case), recognizer self-consistency, DB updates & mastery thresholds
+- **pytest** — 27 real tests: dataset integrity (exactly 26 letters), quiz scoring math, feature extraction (11-D vector, blank-image edge case), recognizer self-consistency, DB updates & mastery thresholds
 - 100% offline — no API keys, no network calls, reproducible with `--seed`
 
 ## Project Structure
@@ -109,7 +109,7 @@ signbridge/
 │   ├── recognizer.py          # synthetic silhouettes + contour features + matching
 │   ├── recognize.py           # `recognize` CLI
 │   └── demo.py                # bundled demo (also regenerates assets/)
-├── tests/                     # 21 pytest tests
+├── tests/                     # 27 pytest tests
 └── assets/                    # hero.png, alphabet_grid.png, cli_screenshot.png, progress_chart.png
 ```
 
